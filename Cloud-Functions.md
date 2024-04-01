@@ -75,7 +75,7 @@ Retrieves all existing reservations from the Firestore database and formats thei
 A JSON object containing an array of reservations, each with formatted start and end times, the name of the reservation holder, the number of invitees, and the table number.
 
 
-**Example Output**
+**Example**
 `[
     {
         "start": "March 31, 2024 at 11:00:00 AM UTC-6",
