@@ -7,6 +7,8 @@ Creates a new reservation in the system by assigning an available table for the 
 * **time:** The time for the reservation in 24-hour format (HH:MM).
 * **name:** The name under which the reservation is booked.
 * **invitees:** The number of guests included in the reservation.
+
+
 **Example**
 `{
   "date": "2024-03-31",
@@ -16,6 +18,8 @@ Creates a new reservation in the system by assigning an available table for the 
 }> `
 ### Output
 A JSON object containing either a confirmation message with the assigned table number or an error message detailing why the reservation could not be made.
+
+
 **Example**
 `{
   "message": "Reservation successfully created with table #2"
@@ -26,6 +30,8 @@ Recommends optimal reservation times based on the requested meal type and date, 
 ### Input Parameters
 * **mealType:** The type of meal for the reservation (brunch, lunch, coffee, dinner).
 * **date:** The date for which the reservation time recommendation is sought (YYYY-MM-DD).
+
+
 **Example**
 `{
   "mealType": "lunch",
@@ -34,6 +40,8 @@ Recommends optimal reservation times based on the requested meal type and date, 
 `
 ### Output
 A JSON object listing a recommended time for the reservation based on availability.
+
+
 **Example**
 `{
   "date": "2024-03-31",
@@ -65,6 +73,8 @@ Returns an array of table numbers that are available for reservation between the
 Retrieves all existing reservations from the Firestore database and formats their start and end times to the UTC-6 timezone for display.
 ### Output
 A JSON object containing an array of reservations, each with formatted start and end times, the name of the reservation holder, the number of invitees, and the table number.
+
+
 **Example Output**
 `[
     {
