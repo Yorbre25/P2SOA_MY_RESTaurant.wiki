@@ -12,8 +12,11 @@ Creates a new reservation in the system by assigning an available table for the 
 **Example**
 `{
   "date": "2024-03-31",
+
   "time": "13:00",
+
   "name": "Adri",
+
   "invitees": 4
 }> `
 ### Output
