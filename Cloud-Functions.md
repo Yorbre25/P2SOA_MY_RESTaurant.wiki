@@ -116,8 +116,8 @@ Como input se recibe un objecto en formato json, con la siguiente estructura
 {
     "meal":{
         "main_dish":"Pizza",
-        "drink":"coke",
-        "dessert":"ice cream"
+        "drink":"",
+        "dessert": "ice cream"
     },
     "recommendation_of":["drink"]
 }
@@ -127,12 +127,9 @@ Cabe resaltar que al enviar inputs,este servicio realiza verificaciones de entra
 
 ## Output
 ```
-{
-    "meal":{
-        "main_dish":"Pizza",
-        "drink":"coke",
-        "dessert":"sweets"
-    },
-    "recommendation_of":["drink"]
-}
+   {
+    "main_dish":"Pizza",
+    "drink":"coke",
+    "dessert":"ice cream"
+   }
 ```
