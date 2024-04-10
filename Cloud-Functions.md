@@ -95,3 +95,44 @@ A JSON object containing an array of reservations, each with formatted start and
     ...
 ]
 ```
+
+# Recommendation System
+
+## Funcionamiento
+Esta función permite dado un input del usuario consistente en algunas elecciones de menu, le realiza la recomendación del tipo de elemento solicitado.
+
+Existen tres tipos de items en el menu
+* main_dish: plato principal
+* drink: bebida
+* dessert: postre
+
+El usuario puede escoger de nuestro menu hasta dos de los anteriores elementos y solicita como recomendación el elemento del tipo restante. También puede escoger un único elemento y solicitar los otros dos restantes. Finalmente como caso extremo puede no presentar ninguna preferencia y solicitar las tres recomendaciones. O puede ingresar los tres platos, en cuyo caso no se le recomendará nada y simplemente se le redirigiran los platos que ya presentó
+
+## Input
+
+Como input se recibe un objecto en formato json, con la siguiente estructura
+
+'''
+{
+    "meal":{
+        "main_dish":"Pizza",
+        "drink":"coke",
+        "dessert":"ice cream"
+    },
+    "recommendation_of":["drink"]
+}
+
+'''
+Cabe resaltar que al enviar inputs,este servicio realiza verificaciones de entrada, en este caso, se verifica que "meal" sea un objecto con los campos especificados, además que estos campos deben tener un valor string cada uno. Por otro lado se verifica que "recommendation_of" exista además que su valor debe ser una lista de string, donde los únicos posibles string validos son: "main_dish", "coke" y "dessert"
+
+## Output
+'''
+{
+    "meal":{
+        "main_dish":"Pizza",
+        "drink":"coke",
+        "dessert":"sweets"
+    },
+    "recommendation_of":["drink"]
+}
+'''
