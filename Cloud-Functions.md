@@ -49,7 +49,8 @@ A JSON object listing a recommended time for the reservation based on availabili
 
 
 **Example**
-> {
+```
+ {
   "date": "2024-03-31",
   "mealType": "lunch",
   "availabilities": [
@@ -67,7 +68,7 @@ A JSON object listing a recommended time for the reservation based on availabili
     "availableTables": 3
   }
 }
-
+```
 ## CheckTableAvailability
 Checks table availability between given start and end times. It filters through all reservations to find which tables are already booked within the specified timeframe and returns a list of tables that are still available. This function is used internally to assist other endpoints, such as /create-reservation and /recommend-reservation-time, in determining table availability for new reservations.
 ### Input Parameters
@@ -82,7 +83,8 @@ A JSON object containing an array of reservations, each with formatted start and
 
 
 **Example**
-> [
+```
+ [
     {
         "start": "March 31, 2024 at 11:00:00 AM UTC-6",
         "end": "March 31, 2024 at 12:00:00 PM UTC-6",
@@ -92,3 +94,4 @@ A JSON object containing an array of reservations, each with formatted start and
     },
     ...
 ]
+```
