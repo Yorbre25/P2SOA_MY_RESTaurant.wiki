@@ -14,4 +14,8 @@ En este caso, se puede analizar el tipo de información que brindan los distinto
 * Análisis de sentimiento
 Se puede notar que ninguna de estas representa información critica y particularmente incluso puede resultar ventajoso para el negocio que puedan ser accedidos sin autenticación, ya que facilitaría la integración a servicios externos como aplicaciones de comida u otro estilo si se desea.
 
-Una excepción puede constituir al API especializado al acceso de sentimientos, que si bien de manera directa no revela información fundamental, puede exponer al menos de manera indirecta información que podría utilizarse para generar el propio conjunto de datos a entrenar, debido a esto, además de que por propias necesidad del servicio, este servicio se debe acceder mediante token
+Una excepción puede constituir al API especializado al acceso de sentimientos, que si bien de manera directa no revela información fundamental, puede exponer al menos de manera indirecta información que podría utilizarse para generar el propio conjunto de datos a entrenar, debido a esto, además de que por propias necesidad del servicio, este servicio se debe acceder mediante token, esto se discutira más extendido en la sesión correspondiente.
+
+# Seguridad en cada servicio
+## Sentiment-Analysis model
+En este caso, este corresponde a un API la cual permite el acceso a la utilización del modelo de analisis de sentimiento entrenado. En este caso, como se explico anteriormente este requiere de un token de acceso, por lo tanto el servicio que lo vaya a utilizar requiere de este token para poder acceder, como tal es fundamental proveer acceso y utilización segura de dicho token, con el fin de que usuarios indeseados no consigan acceso. Para ello se utiliza el Google Cloud Secret Manager, el cual permite el almacenamiento de contraseñas y tokens para la utilización por otros servicios en el mismo proyecto de Cloud sin comprometer la seguridad del sistema exponiendo el token
