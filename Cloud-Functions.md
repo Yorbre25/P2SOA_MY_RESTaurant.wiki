@@ -142,3 +142,10 @@ In the following image you can see the request's flow in which the function part
 As discussed previously the recommendation service, given the restaurant menu, and the selected inputs by sent by the front end, shows the menu suggested for consumption 
 ![recommendation_flow](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/354487cb-9ae1-4806-a7cd-46ca0de105b5)
 
+
+# Sentiment Analysis 
+
+## Operation
+## Input
+## Output
+## Function in the system
