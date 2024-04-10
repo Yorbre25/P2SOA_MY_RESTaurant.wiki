@@ -98,10 +98,10 @@ A JSON object containing an array of reservations, each with formatted start and
 
 # Recommendation System
 
-## Funcionamiento
-Esta función permite dado un input del usuario consistente en algunas elecciones de menu, le realiza la recomendación del tipo de elemento solicitado.
+## Operationt
+This function, given a user input consisting of some menu choices, provides recommendations for the requested type of item.
 
-Existen tres tipos de items en el menu
+There are three types of items on the menu
 
 * main_dish
 * drink
