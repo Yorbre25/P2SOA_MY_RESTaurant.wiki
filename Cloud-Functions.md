@@ -24,10 +24,11 @@ A JSON object containing either a confirmation message with the assigned table n
 
 
 **Example**
-> {
+```
+ {
   "message": "Reservation successfully created with table #2"
 }
-
+```
 ## RecommendReservationTime
 Recommends optimal reservation times based on the requested meal type and date, taking into account current table availability and demand.
 ### Input Parameters
@@ -36,10 +37,12 @@ Recommends optimal reservation times based on the requested meal type and date, 
 
 
 **Example**
-> {
+```
+ {
   "mealType": "lunch",
   "date": "2024-03-31"
 }
+```
 
 ### Output
 A JSON object listing a recommended time for the reservation based on availability.
