@@ -19,3 +19,6 @@ Una excepción puede constituir al API especializado al acceso de sentimientos, 
 # Seguridad en cada servicio
 ## Sentiment-Analysis model
 En este caso, este corresponde a un API la cual permite el acceso a la utilización del modelo de analisis de sentimiento entrenado. En este caso, como se explico anteriormente este requiere de un token de acceso, por lo tanto el servicio que lo vaya a utilizar requiere de este token para poder acceder, como tal es fundamental proveer acceso y utilización segura de dicho token, con el fin de que usuarios indeseados no consigan acceso. Para ello se utiliza el Google Cloud Secret Manager, el cual permite el almacenamiento de contraseñas y tokens para la utilización por otros servicios en el mismo proyecto de Cloud sin comprometer la seguridad del sistema exponiendo el token
+
+## Sentiment-Analysis API
+En este caso esta consiste en un entry point para el modelo anteriormente descrito. Este integra la utilización del token mencionado. Además de realizar la gestión de códigos de error para evitar tanto metodos como formatos no esperados. En cuanto el acceso en si al api, esta se encuentra para acceso publico si autorización, ya que no entrega información fundamental ni realiza ningun tipo de modificación. A futuro, planeado actualización del dataset con nuevas reseñas puede ser que esto deba ser actualizado
