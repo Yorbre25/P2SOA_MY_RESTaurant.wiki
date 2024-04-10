@@ -98,7 +98,7 @@ A JSON object containing an array of reservations, each with formatted start and
 
 # Recommendation System
 
-## Operationt
+## Operation
 This function, given a user input consisting of some menu choices, provides recommendations for the requested type of item.
 
 There are three types of items on the menu
@@ -106,6 +106,8 @@ There are three types of items on the menu
 * main_dish
 * drink
 * dessert
+
+
 The user can choose up to two of the above elements from our menu and request a recommendation for the remaining type of item. They can also choose only one item and request recommendations for the other two. Finally, as an extreme case, they may have no preferences and request recommendations for all three items. Or they can enter all three dishes, in which case nothing will be recommended to them, and they will simply be redirected to the dishes they already provided.
 
 ## Input
