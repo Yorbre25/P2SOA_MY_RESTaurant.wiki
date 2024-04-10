@@ -102,15 +102,15 @@ A JSON object containing an array of reservations, each with formatted start and
 Esta función permite dado un input del usuario consistente en algunas elecciones de menu, le realiza la recomendación del tipo de elemento solicitado.
 
 Existen tres tipos de items en el menu
-* main_dish: plato principal
-* drink: bebida
-* dessert: postre
 
-El usuario puede escoger de nuestro menu hasta dos de los anteriores elementos y solicita como recomendación el elemento del tipo restante. También puede escoger un único elemento y solicitar los otros dos restantes. Finalmente como caso extremo puede no presentar ninguna preferencia y solicitar las tres recomendaciones. O puede ingresar los tres platos, en cuyo caso no se le recomendará nada y simplemente se le redirigiran los platos que ya presentó
+* main_dish
+* drink
+* dessert
+The user can choose up to two of the above elements from our menu and request a recommendation for the remaining type of item. They can also choose only one item and request recommendations for the other two. Finally, as an extreme case, they may have no preferences and request recommendations for all three items. Or they can enter all three dishes, in which case nothing will be recommended to them, and they will simply be redirected to the dishes they already provided.
 
 ## Input
 
-Como input se recibe un objecto en formato json, con la siguiente estructura
+As input the user must send a json with the following structure
 
 ```
 {
@@ -123,7 +123,8 @@ Como input se recibe un objecto en formato json, con la siguiente estructura
 }
 
 ```
-Cabe resaltar que al enviar inputs,este servicio realiza verificaciones de entrada, en este caso, se verifica que "meal" sea un objecto con los campos especificados, además que estos campos deben tener un valor string cada uno. Por otro lado se verifica que "recommendation_of" exista además que su valor debe ser una lista de string, donde los únicos posibles string validos son: "main_dish", "coke" y "dessert"
+
+It is worth mentioning that when sending inputs, this service performs input validations. In this case, it is verified that "meal" is an object with the specified fields, and furthermore, these fields must each have a string value. On the other hand, it is verified that "recommendation_of" exists and its value must be a list of strings, where the only possible valid strings are: "main_dish", "coke", and "dessert".
 
 ## Output
 ```
