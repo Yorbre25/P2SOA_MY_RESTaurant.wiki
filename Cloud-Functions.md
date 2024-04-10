@@ -112,7 +112,7 @@ El usuario puede escoger de nuestro menu hasta dos de los anteriores elementos y
 
 Como input se recibe un objecto en formato json, con la siguiente estructura
 
-'''
+```
 {
     "meal":{
         "main_dish":"Pizza",
@@ -122,11 +122,11 @@ Como input se recibe un objecto en formato json, con la siguiente estructura
     "recommendation_of":["drink"]
 }
 
-'''
+```
 Cabe resaltar que al enviar inputs,este servicio realiza verificaciones de entrada, en este caso, se verifica que "meal" sea un objecto con los campos especificados, además que estos campos deben tener un valor string cada uno. Por otro lado se verifica que "recommendation_of" exista además que su valor debe ser una lista de string, donde los únicos posibles string validos son: "main_dish", "coke" y "dessert"
 
 ## Output
-'''
+```
 {
     "meal":{
         "main_dish":"Pizza",
@@ -135,4 +135,4 @@ Cabe resaltar que al enviar inputs,este servicio realiza verificaciones de entra
     },
     "recommendation_of":["drink"]
 }
-'''
+```
