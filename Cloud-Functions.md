@@ -136,3 +136,6 @@ It is worth mentioning that when sending inputs, this service performs input val
     "dessert":"ice cream"
    }
 ```
+
+## Function in the system
+
