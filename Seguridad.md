@@ -1,0 +1,17 @@
+# Seguridad General
+## HTTPS
+Se implementaron distintos servicios mediante Cloud Google Function, las cuales con accesibles mediante TCP/IP. Debido a la anterior y que se transmiten datos, si bien no de alto riesgo, resulta prudente contar con una conexión HTTPS con el fin de evitar intercepción de los datos
+
+## Autenticación
+### Autenticación para edición de servicios
+En cuestión de edición, eliminación o actualización de las Cloud Function y distintos servicios dentro del proyecto de Google, requiere administrar con un grado de seguridad fuerte el acceso, ya que comprometer este acceso puede implicar perdida de datos o eliminación no deseado de los recursos. En este caso se utiliza Identity and Access Management (IAM), la cual mediante administración de Roles y politicas de organización puede asignar a cada usuario parte del proyecto lo mínimos permisos requeridos de acceso. Esta por ejemplo es una medida tomada, en donde solo se le asignaron los roles necesarios para el trabajo de cada integrante.
+
+### Autenticació para solicitud a los servicios
+En este caso, se puede analizar el tipo de información que brindan los distintos servicios en este caso
+* Información de menu del restaurante
+* Recomendaciones de comida
+* Recomendación de hora de cita
+* Análisis de sentimiento
+Se puede notar que ninguna de estas representa información critica y particularmente incluso puede resultar ventajoso para el negocio que puedan ser accedidos sin autenticación, ya que facilitaría la integración a servicios externos como aplicaciones de comida u otro estilo si se desea.
+
+Una excepción puede constituir al API especializado al acceso de sentimientos, que si bien de manera directa no revela información fundamental, puede exponer al menos de manera indirecta información que podría utilizarse para generar el propio conjunto de datos a entrenar, debido a esto, además de que por propias necesidad del servicio, este servicio se debe acceder mediante token
