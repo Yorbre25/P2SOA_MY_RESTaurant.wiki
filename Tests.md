@@ -25,5 +25,5 @@ All unit tests were successfully passed
 
 ## Integration Testing
 Different integration tests were conducted on the backend to ensure that the returned values and errors are correct when calling the recommendation, feedback, and reservation services. No erroneous behavior was observed.
-![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62965634/0ebd8b42-4600-4e4c-b2cb-072af6e1a5f0)
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62965634/d801ee7f-cf31-4e18-b485-b2ffff568827)
 
