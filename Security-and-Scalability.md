@@ -28,3 +28,11 @@ This API is available to provide, in list form, the different items available on
 
 ## Backend
 The backend enables the system to conceal all services, microservices, URL directions, and types of methods used for business logic. Additionally, it intercepts all information provided to the frontend, (responses with data and error messages), translating them to prevent any unnecessary information from being leaked to the client.
+
+# Scalability
+A highly decoupled system, like the one described, facilitates scaling individual components rather than the entire system. For instance, suppose there arises a future need for increased access to the recommendation function. By hosting this function as a Google Cloud Function, it becomes feasible to scale it independently to meet demand without necessitating scaling for the entire restaurant system. This approach proves to be more cost-effective and resource-efficient, as it optimizes scalability efforts and resources allocation
+
+##Google Cloud Functions and Scalability
+The use of serverless architecture with Google Cloud Functions enables automatic scaling based on incoming traffic, ensuring seamless performance and responsiveness even during peak usage periods. Additionally, this modular design enhances agility and facilitates updates or changes to specific functionalities without affecting other parts of the system, thereby promoting easier maintenance and development.
+
+Google Cloud Functions are seamlessly integrated with Google Cloud services, such as Cloud Pub/Sub, Cloud Storage, and Cloud Firestore. This integration facilitates the development of larger and more complex applications with minimal friction.
