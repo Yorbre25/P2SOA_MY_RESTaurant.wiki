@@ -1,7 +1,7 @@
 The unit tests were carried out for the different services. Here are some examples.
 
 ## Unit Test
-Each function of each service was tested independently, both with the expected input parameters and with erroneous inputs. Expected behavior was verified in returning expected values and in error handling.
+Each function of every service was independently tested, utilizing both anticipated input parameters and erroneous inputs. The testing verified the anticipated behavior in returning values and handling errors.
 
 ### Menu Retriever
 ![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62673860/662a4804-5d5b-485b-9dc7-8ace6d331f82)
