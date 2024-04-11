@@ -147,5 +147,20 @@ As discussed previously the recommendation service, given the restaurant menu, a
 
 ## Operation
 ## Input
+```
+The function recieves a json with the following structure
+{
+    "review":"Incredible experience. The food was so tasteful"
+}
+```
+input type validation its applied. The review key must exist and the value must be an string. An empty string will no return and error status code, but will show a scale 0 msg: Error 
 ## Output
+```
+{
+    "msg": "Wow! We're thrilled to hear that you had an outstanding experience with our service. Thank you for your support!",
+    "scale": 4.0
+}
+```
 ## Function in the system
+
+![sentiment_analysis](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/2fc97328-4540-47e0-ae0d-2ce0e0d82b97)
