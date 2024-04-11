@@ -163,4 +163,4 @@ input type validation its applied. The review key must exist and the value must 
 ```
 ## Function in the system
 
-![sentiment_analysis](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/2fc97328-4540-47e0-ae0d-2ce0e0d82b97)
+![sentiment_analysis_flow](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/305a9f4a-1abb-44de-a4f8-559af3e67141)
