@@ -33,10 +33,14 @@ If not available, the response will be:
 
 ```
 {
-    "available": false,
-    "message": "The time slot is not available for reservation."
+"available": false,
+"message": "The time slot is not available for reservation.",
+"alternative_date": "2024-05-16",
+"alternative_time": "20:00"
 }
 ```
+
+In the event that the requested time slot is not available, the function also provides alternatives to assist the user in finding the next available options. The response includes an `alternative_date` (at the requested time) and an `alternative_time` (on the requested date), suggesting the next possible slot for reservation based on the existing bookings. 
 
 ## Function in the System
 
