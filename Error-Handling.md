@@ -16,3 +16,8 @@ All error responses follow a standard JSON structure to provide consistent and a
 {
     "msg": "Description of the error"
 }
+
+# Handling Errors as a Client
+When consuming the API, it's important for clients to check the HTTP status code of each response. 
+* In case of a 400 Bad Request error, clients are advised to review the request payload to ensure all required fields are present and correctly formatted. 
+* For 405 Method Not Allowed errors, the client should confirm that the HTTP method is set to POST.
