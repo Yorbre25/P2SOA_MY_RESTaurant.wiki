@@ -1,6 +1,6 @@
 The unit tests were carried out for the different services. Here are some examples.
 
-## Unit Test
+## Unit Testing
 Each function of every service was independently tested, utilizing both anticipated input parameters and erroneous inputs. The testing verified the anticipated behavior in returning values and handling errors.
 
 ### Menu Retriever
@@ -20,5 +20,10 @@ All unit tests were successfully passed
 ![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62965634/28be2a00-ee00-40c1-b3f3-1898fc23cf10)
 All unit tests were successfully passed
 
-## Integration Test
+## Load Testing 
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62965634/6307a497-13a1-4722-bdc6-017b346fd60c)
+
+## Integration Testing
 Different integration tests were conducted on the backend to ensure that the returned values and errors are correct when calling the recommendation, feedback, and reservation services. No erroneous behavior was observed.
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62965634/0ebd8b42-4600-4e4c-b2cb-072af6e1a5f0)
+
