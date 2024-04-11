@@ -1,0 +1,19 @@
+The unit tests were carried out for the different services. Here are some examples.
+
+## Unit Test
+
+### Menu Retriever
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62673860/662a4804-5d5b-485b-9dc7-8ace6d331f82)
+All unit tests were successfully passed
+
+### Sentiment Analysis (Feedback)
+
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62673860/08106c7e-5f91-4727-a679-907d4014c332)
+All unit tests were successfully passed
+
+### Recommendation system
+![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62673860/cb835a27-aa0a-412b-a862-f7cc21889f5d)
+All unit tests were successfully passed
+
+### Integracion
+Different integration tests were conducted on the backend to ensure that the returned values and errors are correct when calling the recommendation, feedback, and reservation services. No erroneous behavior was observed.
