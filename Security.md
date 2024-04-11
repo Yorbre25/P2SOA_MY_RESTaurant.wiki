@@ -25,3 +25,6 @@ It consists of an entry point for the previously described model. This integrate
 
 ## Menu API
 This API is available to provide, in list form, the different items available on the menu. As can be deduced, this does not consist of critical information, since a restaurant's menu is generally public and is even often posted on various social networks so that customers can request it. For the above and anticipating the use of this API for some external service that desires it, in this case, requests are allowed without authorization to the API, as well as no regulation of origins.
+
+## Backend
+The backend enables the system to conceal all services, microservices, URL directions, and types of methods used for business logic. Additionally, it intercepts all information provided to the frontend, (responses with data and error messages), translating them to prevent any unnecessary information from being leaked to the client.
