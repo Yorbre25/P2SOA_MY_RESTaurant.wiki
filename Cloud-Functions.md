@@ -146,6 +146,7 @@ As discussed previously the recommendation service, given the restaurant menu, a
 # Sentiment Analysis 
 
 ## Operation
+This function recieves input message from a client, supposedly a review for the service in the restaurant and returns a msg to show and scale, so the front end can show the client a response for his/her review. Once received, this services, using the authorization token, request to the AI model to evaluate the service review message a value in a scale from 0 to 4, where 0 its the assigned to the worst experiences whereas the 4 its related to the best experience. You can picture it as 0 being 1 start review while 5 being 4 start review
 ## Input
 ```
 The function recieves a json with the following structure
@@ -162,5 +163,7 @@ input type validation its applied. The review key must exist and the value must 
 }
 ```
 ## Function in the system
+
+The following figure show the flow that the system follows once a front end request for a review's sentiment analysis. As reflected in the image, the API service only has direct interaction with the Sentiment Analysis AI model and the backend
 
 ![sentiment_analysis_flow](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/54720338/305a9f4a-1abb-44de-a4f8-559af3e67141)
