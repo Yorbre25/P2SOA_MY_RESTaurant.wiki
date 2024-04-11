@@ -9,12 +9,12 @@ The process of creating and merging branches is as follows:
 
 Branch Creation:
 
-Master -> Develop
-Develop -> Feature
+- Master -> Develop
+- Develop -> Feature
 
 Branch Merging:
 
-Develop -> Master (for the creation of a new release)
-Feature -> Develop (followed by the deletion of the implemented feature branch)
+- Develop -> Master (for the creation of a new release)
+- Feature -> Develop (followed by the deletion of the implemented feature branch)
 
 Project deployment occurs each time a branch is merged into Develop, ensuring that the latest updates are available.
