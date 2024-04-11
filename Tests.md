@@ -15,5 +15,5 @@ All unit tests were successfully passed
 ![image](https://github.com/Yorbre25/P2SOA_MY_RESTaurant/assets/62673860/cb835a27-aa0a-412b-a862-f7cc21889f5d)
 All unit tests were successfully passed
 
-### Integracion
+### Integration Test
 Different integration tests were conducted on the backend to ensure that the returned values and errors are correct when calling the recommendation, feedback, and reservation services. No erroneous behavior was observed.
