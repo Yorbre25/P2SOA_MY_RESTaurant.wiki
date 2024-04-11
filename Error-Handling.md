@@ -16,6 +16,7 @@ All error responses follow a standard JSON structure to provide consistent and a
 {
     "msg": "Description of the error"
 }
+```
 
 # Handling Errors as a Client
 When consuming the API, it's important for clients to check the HTTP status code of each response. 
