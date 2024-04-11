@@ -1,7 +1,4 @@
 # Cost Factors
-## Firestore
-* **Read/Write/Delete Operations:** Cost increase with intensive use.
-* **Storage:** Costs increase with the volume of stored data.
 ## Cloud Functions
 * **Invocations:** Cost increase with each function execution.
 * Execution Time and Resources: Cost increase with prolonged execution time and excessive memory or CPU usage.
